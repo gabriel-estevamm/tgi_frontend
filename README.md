@@ -36,5 +36,4 @@ https://i.imgur.com/cdPqdpu.png
 - Bootstrap
 
 ## Contato
-- Email: gabriel.estevammaciel@gmail.com
 - Linkedin: https://www.linkedin.com/in/gabriel-estevam-maciel/
